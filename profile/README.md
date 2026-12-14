@@ -11,7 +11,6 @@ We welcome issues and pull requests for documentation improvements, bug reports,
 👩‍💻 **Useful resources**
 
 - 🌐 Official website: [mammotion.com](https://mammotion.com/)
-- 🛟 Product support: [Support Center](https://mammotion.com/pages/support)
 - 📚 Developer docs: See the README in each repository
 
 🧙 **Remember**
