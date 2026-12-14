@@ -2,22 +2,17 @@
 
 🙋‍♀️ **A short introduction**
 
-Mammotion is a technology brand focused on smart yard and outdoor maintenance robots, with core products including wire-free robotic lawn mowers and robotic pool cleaners. We make outdoor yard care more automated, easier, and more sustainable through robotics.
+MAMMOTION is an outdoor-robotics brand dedicated to revolutionizing lawn and yard care. Founded in 2016, we build wire-free robotic lawn mowers, self-emptying lawn sweeping mowers, professional autonomous mowers, and cordless robotic pool cleaners.
 
 🌈 **Contribution guidelines**
 
-We welcome issues and pull requests for documentation improvements, bug reports, and open-source collaborations. Please follow the `CONTRIBUTING.md` in each repository. For product support, please use our official channels.
+We welcome issues and pull requests for documentation improvements, bug reports, and open-source collaborations. GitHub is dedicated to code and developer documentation — for product support or warranty claims, please use our official support channels.
 
 👩‍💻 **Useful resources**
 
-- 🌐 Official website: https://mammotion.com/
-- 🛟 Product support: See the support page on our website
+- 🌐 Official website: [mammotion.com](https://mammotion.com/)
+- 🛟 Product support: [Support Center](https://mammotion.com/pages/support)
 - 📚 Developer docs: See the README in each repository
-
-🍿 **Fun facts**
-
-- 🤖 We believe lawn mowing and pool cleaning can be handed over to robots.
-- 🌿 We love outdoor testing and practical robotics.
 
 🧙 **Remember**
 
