@@ -2,7 +2,7 @@
 
 🙋‍♀️ **A short introduction**
 
-MAMMOTION is an outdoor-robotics brand dedicated to revolutionizing lawn and yard care. Founded in 2016, we build wire-free robotic lawn mowers, self-emptying lawn sweeping mowers, professional autonomous mowers, and cordless robotic pool cleaners.
+MAMMOTION is an outdoor-robotics brand dedicated to revolutionizing robotic outdoor solutions. Our core products include perimeter wire-free robot lawn mowers, self-emptying lawn sweeping mowers, and cordless robotic pool cleaners. We aim to make outdoor yard care smart, effortless, and sustainable through robotics.
 
 🌈 **Contribution guidelines**
 
